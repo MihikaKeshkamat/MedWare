@@ -1,0 +1,164 @@
+/* Import Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Comme:wght@400;600;700&family=Open+Sans:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root Variables */
+:root {
+  --primary-color-1: #76c893;
+  --primary-color-2: #52b69a;
+  --secondary-color-1: #34a0a4;
+  --secondary-color-2: #168aa6;
+  --secondary-color-3: #093e1a;
+  --accent-color-1: #c5f9c9;
+  --background-color-1: #f5f5f5;
+  --background-color-2: #152b2c;
+  --font-family-1: "Roboto", sans-serif;
+  --font-family-2: "Open Sans", sans-serif;
+  --font-family-heading: "Comme", sans-serif;
+}
+
+/* Global */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-family-1);
+  background-color: var(--background-color-1);
+  color: #333;
+}
+
+/* Navigation */
+nav {
+  width: 40%;
+}
+
+nav a,
+nav button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  font-family: var(--font-family-2);
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+nav a:hover,
+nav button:hover {
+  background-color: var(--primary-color-2);
+  color: var(--background-color-1);
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Typography */
+.modal-heading {
+  font-family: var(--font-family-heading);
+}
+
+.hero-text {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+}
+
+.hero-stanza {
+  font-family: var(--font-family-1);
+}
+
+/* Images and Layout */
+.img-wrapper {
+  min-width: 300px;
+}
+
+.img-wrapper-predictor {
+  background-color: var(--accent-color-1);
+}
+
+/* Disease Predictor Section */
+.dpWindow {
+  min-height: 165vh;
+  background-color: #f9fafb;
+  padding: 1rem;
+}
+
+.symptoms {
+  min-height: 60vh;
+}
+
+.added-symptoms {
+  overflow-y: auto;
+}
+
+.bttns-container:nth-child(n) {
+  min-width: 425px;
+}
+
+/* Footer */
+footer {
+  min-height: 25vh;
+  background-color: var(--background-color-2);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Headings & Grid */
+.heading {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.grid-container {
+  max-width: 100%;
+}
+
+/* 7-column grid */
+.gridd {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+/* Dropdown */
+.dropdown-option {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 90vh;
+  background-color: #fff;
+  border-right: 1px solid #e2e8f0;
+}
+
+/* Cards and Containers */
+.current-medications {
+  background-color: #ffffff;
+  color: #4a5568;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1),
+              0 1px 2px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Loading Response Overlay */
+.responseCall {
+  background-color: rgba(153, 236, 182, 0.289);
+}
